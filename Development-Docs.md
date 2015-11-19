@@ -2,9 +2,14 @@
 
 This document should contain all the information necessary to get started developing for Dunmo.
 
+- [Getting Started](#getting-started)
 - [Feature Development](#feature-development)
 - [Deployment](#deployment)
 - [Tools](#tools)
+
+## Getting Started
+
+TODO - Should explain the process of cloning the Dunmo repository and setting it up for development.
 
 ## Feature Development
 
