@@ -3,6 +3,7 @@
 This document should contain all the information necessary to get started developing for Dunmo.
 
 - [Getting Started](#getting-started)
+- [Managing Issues and Milestones](#issues-and-milestones)
 - [Feature Development](#feature-development)
 - [Deployment](#deployment)
 - [Tools](#tools)
@@ -10,6 +11,12 @@ This document should contain all the information necessary to get started develo
 ## Getting Started
 
 TODO - Should explain the process of cloning the Dunmo repository and setting it up for development.
+
+## Issues and Milestones
+
+TODO - Should explain versioning, how we use issues, how we use milestones, and how to create or modify any of the previous.
+
+[On versioning at Dunmo](https://medium.com/javascript-scene/software-versions-are-broken-3d2dc0da0783)
 
 ## Feature Development
 
