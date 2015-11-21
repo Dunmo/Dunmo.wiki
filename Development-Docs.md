@@ -62,7 +62,7 @@ The manual deployment process is as follows:
 - Install the npm packages: `cd /home/dunmo/bundle/programs/server && npm install`
 - Restart the server instance: `stop dunmo; start dunmo`
 
-Occasionally the server script will break, in which case you'll want to source all of the necessary ENV vars manually and run this command from the `/home/dunmo/bundle` directory: `node main.js >> /home/dunmo/dunmo.log &`
+Occasionally the server script will break, in which case you'll want to `sudo reboot` (in case any instance is already running on port 3000 as a zombie process), ssh back in, source all of the necessary ENV vars manually and run this command from the `/home/dunmo/bundle` directory: `node main.js >> /home/dunmo/dunmo.log &`
 
 ## Tools
 
