@@ -45,7 +45,6 @@ If you're on an Ubuntu machine, deployment is simple. Just run `bin/deploy` from
 For other operating systems, you'll need to build on the server.
 
 The manual deployment process is as follows:
-
 - Connect to the production server: `ssh root@dunmoapp.com`
 - Ensure you have the latest versions of system packages: `sudo apt-get update && sudo apt-get upgrade && sudo apt-get autoclean`
 - Ensure you have the correct node version (latest Meteor-supported is 0.10.40): `node --version`
@@ -60,11 +59,20 @@ The manual deployment process is as follows:
 - Navigate to the dunmo home directory `cd /home/dunmo/`
 - Unpack the new bundle: `tar -zxf /home/dunmo/source.tar.gz`
 - Install the npm packages: `cd /home/dunmo/bundle/programs/server && npm install`
+
+Right now, the server script is broken, so do this:
+- Restart the server in case any instance is already running on port 3000 as a zombie process: `sudo reboot`
+- Login to the server after it restarts: `ssh root@dunmoapp.com`
+- Change to the bundle directory: `cd /home/dunmo/bundle`
+- Source all of the necessary ENV vars manually: `source /home/dunmo/ENV`
+- Start the node process as a backgroud process: `node main.js >> /home/dunmo/dunmo.log &`
+
+Normally, you would do this:
 - Restart the server instance: `stop dunmo; start dunmo`
+
+Finally, double check that everything worked:
 - Tail the server log to make sure it started correctly: `tail /home/dunmo/dunmo.log`
 - Login to the production site and make sure it all looks right. (Will eventually be supplemented by CI)
-
-Occasionally the server script will break, in which case you'll want to `sudo reboot` (in case any instance is already running on port 3000 as a zombie process), ssh back in, source all of the necessary ENV vars manually and run this command from the `/home/dunmo/bundle` directory: `node main.js >> /home/dunmo/dunmo.log &`
 
 ## Tools
 
