@@ -32,7 +32,7 @@ _~4 hours_ ([Full Article](http://gv.com/lib/the-gv-research-sprint-day-1))
 - Set a tight deadline for interviewing people.
 - Create a profile of the people you want for each test.
 - Create a screener.
-- To find the right people for your interviews, you’ll need a screener questionnaire. Every potential participant fills it out, and you can sort through the responses until you find five people that fit the bill. _Tools: Screener Question Worksheet, Example Screener_
+- To find the right people for your interviews, you’ll need a screener questionnaire. Every potential participant fills it out, and you can sort through the responses until you find five people that fit the bill. _Tools: [Screener Question Worksheet](http://www.gv.com/wp-content/uploads/2014/07/Google-Ventures-Research-Sprint-Screener-Worksheet.pdf), [Example Screener](http://www.gv.com/wp-content/uploads/2014/08/Google-Ventures-Research-Sprint-Sample-recruiting-screener.png)_
 - Post recruiting screener where the right people will see it.
 
 ### Day 2
