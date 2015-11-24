@@ -8,6 +8,7 @@
 ## Basic Principles
 - Documentation - Always take great notes.
 - https://medium.com/intercom-inside/what-we-learned-from-scaling-a-product-team-12e9d2e028b1
+- https://dl.dropboxusercontent.com/u/1018963/Articles/HowSpotifyBuildsProducts.pdf
 
 ## Stage 1: Research
 - Discover requirements and pain points by watching and talking with people in the target market. Create personas. _Tools: Market Research, Focus Groups, Observational Research, Personas_
