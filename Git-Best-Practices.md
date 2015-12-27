@@ -1,0 +1,2 @@
+- Develop your feature, preferably making many small commits, one for each file edit or atomic set of edits
+- Use <a href="http://seesparkbox.com/foundry/semantic_commit_messages" target="_blank">semantic commit messages</a>
