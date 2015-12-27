@@ -29,7 +29,7 @@ The basic procedure for feature development is as follows:
 - If you're using [Toggl](https://toggl.com), start your timer now
 - Create a new git branch off of the `develop` branch using the convention `feature/123-short-name` where the number should match the github issue number
 - If you're using TDD or BDD, write the spec first and consider edge cases
-- Develop your feature, preferrably making many small commits, one for each file edit or atomic set of edits (See [Git Best Practices]() for more info)
+- Develop your feature, preferrably making many small commits, one for each file edit or atomic set of edits (See [Git Best Practices](git-best-practices) for more info)
 - Once the feature is complete, squash commits if necessary and push to the remote
 - Create a pull request on Github to merge the feature branch back into the `develop` branch
 - If necessary, merge any new commits from the `develop` branch into your feature branch and resolve the conflict
