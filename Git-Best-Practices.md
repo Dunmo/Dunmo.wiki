@@ -1,7 +1,7 @@
 - Develop your feature, preferably making many small commits, one for each file edit or atomic set of edits
 - If you want to commit a small edit to an existing commit use `git commit --fixup <COMMIT_HASH>` ([git docs](https://git-scm.com/docs/git-commit))
 - Use <a href="http://seesparkbox.com/foundry/semantic_commit_messages" target="_blank">semantic commit messages</a>
-  - Use `'pkg: add example:package'`, `'pkg: remove example:package'`, and `'pkg: update packages'`
+  - Use `'pkg: add user:package'`, `'pkg: remove user:package'`, and `'pkg: update packages'`
 - Perform a rebase before making a pull request
 
 ## The !fixup Workflow
